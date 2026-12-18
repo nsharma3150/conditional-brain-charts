@@ -1,0 +1,34 @@
+# data and results never go into this repository
+data/
+results/
+logs/
+*.csv
+*.csv.gz
+*.tsv
+*.pkl
+*.rds
+*.RData
+*.npz
+*.npy
+*.json
+*.png
+*.pdf
+*.svg
+*.ttf
+*.log
+cache/
+cache_location_only/
+output/
+outputs/
+reports/
+reports_500_cycles/
+intermediate/
+
+# Python and editors
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+.vscode/
+.idea/
+.env

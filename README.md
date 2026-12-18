@@ -11,7 +11,7 @@ small calibration sample. The remaining analysis scripts (ADNI prognosis, supple
 code) will be added.
 
 All normative models are fitted, evaluated and transferred with
-[NormGAMLSS](https://github.com/NormGAMLSS/NormGAMLSS) 0.2.1.
+[NormGAMLSS](https://github.com/NormGAMLSS/NormGAMLSS) 0.2.2.
 
 **No data and no results are included.** The imaging data come from existing datasets with their own access
 conditions, and fitted models, z-scores and intermediate tables contain individual-level information, so they
